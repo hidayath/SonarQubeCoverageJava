@@ -1,4 +1,4 @@
-name: build java Application 
+name: build java App
 on: 
  push:
   branches:
