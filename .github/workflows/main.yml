@@ -1,4 +1,4 @@
-name: build java App
+name: build java Applications on my laptop
 on: 
  push:
   branches:
